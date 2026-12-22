@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/banner.png" alt="Moosix: Mood + Music" width="100%"></p>
 
-<p align="center"><b>Tell it how you feel. Moosix builds the playlist.</b><br>A mood-first Android music player with full songs through Spotify and a background that dances to the beat.</p>
+<p align="center"><b>Tell it how you feel. Moosix builds the playlist.</b><br>A mood-first Android music player with full songs through YouTube Music and a background that dances to the beat.</p>
 
-<p align="center"><img src="docs/screens.png" alt="Moosix screens" width="100%"></p>
+<p align="center"><img src="docs/screens.png" alt="Moosix screens: the mood picker, Home, the player and search" width="100%"></p>
 
 ## Download
 
@@ -10,8 +10,19 @@ Get the latest **`Moosix-*.apk`** from the [Releases](../../releases/latest) pag
 
 Moosix checks this page for new versions. When one is out, open **Settings, Updates** in the app and tap **Update**.
 
-## Play full songs through Spotify
+## What you get
 
-Moosix works right after install with previews, free songs and the music on your phone. For full songs through Spotify (Premium) you connect your own Spotify developer app: follow the 5-minute [setup guide](SETUP.md). The app contains no keys, and nothing you enter leaves your phone.
+- Full songs through YouTube Music, plus free music from Audius and the Internet Archive and the songs on your phone. No account and nothing to set up.
+- Eighteen animated scenes that follow the beat and suit the song, in the app, on the lock screen and as a live wallpaper.
+- Lock screen player, equalizer, lyrics, playlists, sleep timer and backup.
+- Your last song ready where you left it when you come back.
 
-This repository only hosts the app downloads. Moosix has no backend, no accounts and no tracking.
+YouTube Music support is unofficial and can stop working at any time.
+
+## Permissions
+
+- **Music and audio:** to play the songs already on your phone.
+- **Record audio (Microphone):** Android requires it to read how loud the sound output is, for the background. Nothing is recorded or stored.
+- **Notifications:** for the playback controls.
+
+This repository only hosts the app downloads. Moosix has no backend, no accounts and no tracking. To recommend songs and match the background, the titles and artists of online songs are looked up on ReccoBeats.
